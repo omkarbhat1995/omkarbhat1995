@@ -90,7 +90,7 @@ Currently a **Data Science Intern at NexGen Analytix** in Pune, I focus on large
 * **[Customer Churn Prediction Pipeline & FastAPI Service](https://github.com/omkarbhat1995/Customer-Churn-Prediction-Pipeline)**  
   Engineered an end-to-end classification pipeline (Logistic Regression & Decision Trees) trained on a 1M-row customer dataset, complete with automated preprocessing and a real-time FastAPI inference microservice.
   
-* **[Multi-Ticker Stock Price Regression & Streamlit Dashboard](https://github.com/omkarbhat1995/Stock-Price-Regression)** *(verify exact repo slug)*  
+* **[Multi-Ticker Stock Price Regression & Streamlit Dashboard](https://github.com/omkarbhat1995/Stock-Price-Regression)**   
   Built a modular regression pipeline (Linear, Polynomial, and Decision Tree models) trained across ~1,000 historical equity CSVs, paired with an interactive Streamlit app for trend visualization and model benchmarking.
   
 * **[Airline Fare Prediction Pipeline (`Airline_ML`)](https://github.com/omkarbhat1995/Airline_ML)**  
